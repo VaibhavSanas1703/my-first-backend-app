@@ -1,0 +1,77 @@
+#register-form{
+     width: 100%;
+     height: 80vh;
+     /* background: red; */
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+#register-form form{
+     width: 400px;
+     height: auto;
+     padding: 20px;
+     /* background: yellow; */
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+}
+
+#register-form form div{
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+}
+
+#register-form form div h1{
+     font-size: 2.8rem;
+     color: var(--primary-text);
+     margin-bottom: 1.5rem;
+     font-weight: 500;
+     position: relative;
+}
+
+#register-form form div h1::after{
+     content: "";
+     position: absolute;
+     width: 100%;
+     height: 0.2rem;
+     background: royalblue;
+     bottom: -0.9rem;
+     left: 0;
+}
+
+#register-form form div input{
+     width: 100%;
+     height: 4.4rem;
+     padding: 0 14px;
+     font-size: 1.7rem;
+     background: transparent;
+     outline: none;
+     border: 1px solid rgba(255,255,255,0.1);
+     color: var(--primary-text);
+      border-radius: 0.7rem;
+}
+
+#register-form form div label{
+     font-size: 1.5rem;
+     color: var(--primary-text);
+}
+
+#register-form form div button{
+     margin: 2rem 0;
+     height: 4.7rem;
+     font-size: 1.8rem;
+     background: var(--btn);
+     color: var(--primary-text);
+     outline: none;
+     border: 0;
+     border-radius: 0.7rem;
+}
+
+
+@media (max-width:768px){
+     #register-form{
+          height: 65vh;
+     }
+}

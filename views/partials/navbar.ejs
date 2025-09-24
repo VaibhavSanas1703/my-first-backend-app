@@ -1,0 +1,40 @@
+<header>
+     <nav id="navbar">
+          <div class="logo">
+               <a href="/" class="main__logo">
+                    FlowCode
+               </a>
+          </div>
+          <div id="menu">
+               <ion-icon name="menu-outline"></ion-icon>
+          </div>
+          <div class="navlinks">
+               <ul>
+                    <li><a href="/" class="hover">Home</a></li>
+                    <li><a href="/about" class="hover">About</a></li>
+                    <% if(!locals.user) { %>
+                         <li><a href="/user/auth/register/account" class="hover">Register</a></li>
+                         <li><a href="/user/auth/login/account" class="hover">Login</a></li>
+                         <% } else { %>
+                              <li><a href="/user/auth/register/account" class="hover">Contact us</a></li>
+                              <% } %>
+               </ul>
+          </div>
+          <% if(locals.user) { %>
+               <div id="profile-section">
+                    <div class="profile-icon">
+                         <ion-icon name="person-outline"></ion-icon>
+                    </div>
+                    <div class="profile-details">
+                         <div class="profile-name">
+                              <p>Hello, <%= locals.user.username %></p>
+                         </div>
+                         <div class="line"></div>
+                         <div class="logout-btn">
+                              <a href="/user/auth/logout">Logout</a>
+                         </div>
+                    </div>
+               </div>
+          <% } %>
+     </nav>
+</header>

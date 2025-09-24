@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <%- include("../partials/head") %>
+     <title>FlowCode | <%- title %></title>
+     <% if(locals.css) { %>
+          <link rel="stylesheet" href="/styles/<%- css %>.css">
+     <% } %>
+</head>
+<body>
+     <%- include("../partials/navbar") %>
+     <main>
+          <%- body %>
+     </main>
+    <script src="/js/main.js" defer></script> 
+</body>
+</html>
